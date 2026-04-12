@@ -8,7 +8,7 @@ font-size: 70px;
 .first_class1 {
 background-color: black;
 color: blue;
-border: solid white 5px;
+border: solid rgb(255, 255, 255) 5px;
 border-radius: 10px;
 }
 /* Tamanhos */
