@@ -1,67 +1,76 @@
 /* Seletores */
 body 
 {
-background-color: #3C5939;
-color: white;
-font-size: 70px;
-/* Cores */
-.first_class1 {
-background-color: black;
-color: blue;
-border: solid rgb(236, 244, 10) 5px;
-border-radius: 10px;
-}
-/* Tamanhos */
-.first_class1 {
-    width:1000px ;
-    height:100px;
-}
-/* Alinhamento */
-.first_class1 {
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    height: 200px;
-    text-align: center;
-    margin: 50px;
-}
-.first_class2 {
-background-color: black;
-color: rgb(240, 240, 241);
-border: solid white 5px;
-border-radius: 10px;
-}
-.first_class2 {
-    width:1000px ;
-    height:100px;
-}
-.first_class2 {
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    height: 200px;
-    text-align: center;
-    margin: 50px;  
-}
-.pai{
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    height: 150px;
-    width: 1000px;
-    margin: 50px;
-    border: solid black 5px;
-    border-radius: 10px;
-}
-.filho{
-    text-align: center;
-    margin:auto;
-    width: 500px;
-}
-/* Media (Max-Width) {...} */
-@media (min-width: 600px) {
- .first_class1 {
-background-color: rgb(13, 204, 32);
-}   
-}
+    background-color: #3C5939;
+    color: white;
+    font-size: 70px;
+
+    /* Cores */
+    .first_class1 {
+        background-color: black;
+        color: blue;
+        border: solid rgb(236, 244, 10) 5px;
+        border-radius: 10px;
+    }
+
+    /* Tamanhos */
+    .first_class1 {
+        width: 1000px;
+        height: 100px;
+    }
+
+    /* Alinhamento */
+    .first_class1 {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        height: 200px;
+        text-align: center;
+        margin: 50px;
+    }
+
+    .first_class2 {
+        background-color: black;
+        color: rgb(240, 240, 241);
+        border: solid white 5px;
+        border-radius: 10px;
+    }
+
+    .first_class2 {
+        width: 1000px;
+        height: 100px;
+    }
+
+    .first_class2 {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        height: 200px;
+        text-align: center;
+        margin: 50px;
+    }
+
+    .pai {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        height: 150px;
+        width: 1000px;
+        margin: 50px;
+        border: solid black 5px;
+        border-radius: 10px;
+    }
+
+    .filho {
+        text-align: center;
+        margin: auto;
+        width: 500px;
+    }
+
+    /* Media (Max-Width) {...} */
+    @media (min-width: 600px) {
+        .first_class1 {
+            background-color: rgb(13, 204, 32);
+        }
+    }
 }

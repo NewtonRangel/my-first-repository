@@ -1,4 +1,4 @@
-/*let a = "Carlos ";
+let a = "Carlos ";
 let b = "Alexandre ";
 let idade = 17;
 
@@ -24,7 +24,7 @@ else {
     naoPodeDirigir();
 }
     };
-        */
+       
        let i = 1;
        while (i <= 5) {
         console.log("Número (while):", i);
